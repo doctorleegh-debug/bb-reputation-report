@@ -1,8 +1,32 @@
 {
- "updated": "2026-11-09",
+ "updated": "2026-11-16",
  "rule": "주차(ISO week)마다 새 URL. 같은 주차 재발행은 같은 URL 덮어쓰기(이전 버전은 git 이력에 보존). 루트 index.html은 최신 평판 보고서 사본.",
  "latest": "https://doctorleegh-debug.github.io/bb-reputation-report/",
  "reports": [
+  {
+   "type": "보고서 허브",
+   "published": "2026-11-16",
+   "url": "https://doctorleegh-debug.github.io/bb-reputation-report/hub/2026-11-16.html",
+   "includes": [
+    "평판 2026-W47",
+    "검색 트렌드 2026-W47"
+   ]
+  },
+  {
+   "type": "평판",
+   "week": "2026-W47",
+   "published": "2026-11-16",
+   "url": "https://doctorleegh-debug.github.io/bb-reputation-report/w/2026-W47.html",
+   "stats": "https://doctorleegh-debug.github.io/bb-reputation-report/w/2026-W47.json"
+  },
+  {
+   "type": "검색 트렌드",
+   "round": 13,
+   "week": "2026-W47",
+   "published": "2026-11-16",
+   "url": "https://doctorleegh-debug.github.io/bb-reputation-report/trend/2026-W47.html",
+   "stats": "https://doctorleegh-debug.github.io/bb-reputation-report/trend/2026-W47.json"
+  },
   {
    "type": "보고서 허브",
    "published": "2026-11-09",
