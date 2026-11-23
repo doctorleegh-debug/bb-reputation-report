@@ -9,8 +9,25 @@
    "url": "https://doctorleegh-debug.github.io/bb-reputation-report/hub/2026-11-23.html",
    "includes": [
     "평판 2026-W48",
-    "검색 트렌드 2026-W48"
+    "검색 트렌드 2026-W48",
+    "통합 전략 리포트 (strategy-2026-12)",
+    "월간 성과보고서 2026년 9월~11월"
    ]
+  },
+  {
+   "type": "통합 전략 리포트",
+   "published": "2026-11-23",
+   "url": "https://doctorleegh-debug.github.io/beautyblossom-analytics/report/strategy-2026-12.html",
+   "external": true,
+   "repo": "beautyblossom-analytics"
+  },
+  {
+   "type": "월간 성과보고서",
+   "period": "2026-09~2026-11",
+   "published": "2026-11-23",
+   "url": "https://doctorleegh-debug.github.io/beautyblossom-analytics/r/2026-11-23/",
+   "external": true,
+   "repo": "beautyblossom-analytics"
   },
   {
    "type": "평판",

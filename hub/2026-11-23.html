@@ -90,21 +90,23 @@ footer.end{margin-top:26px;color:var(--faint);font-size:12px;line-height:1.7}
 .c-strat{--c:var(--warn);--cbg:var(--warnbg);--cln:var(--warnln)}
 @media print{.tbtn,.quick{display:none}.card{break-inside:avoid}body{background:#fff}}
 </style>
-</head>
+<style id="hub-extra-cards">.c-strat{--c:#b45309;--cbg:rgba(180,83,9,.10);--cln:rgba(180,83,9,.35)}.c-month{--c:#15803d;--cbg:rgba(21,128,61,.10);--cln:rgba(21,128,61,.35)}.card .secs.wrapn span{white-space:normal}</style></head>
 <body>
 <div class="wrap">
 <header class="top">
-  <div class="brand"><b>뷰블 보고서 허브</b><span>2026.11.23 발행분 · 2개 보고서</span></div>
+  <div class="brand"><b>뷰블 보고서 허브</b><span>2026.11.23 발행분 · 4개 보고서</span></div>
   <button class="tbtn" id="tg" type="button">🌙 다크</button>
 </header>
 
 <section class="hero">
   <h1>이번 주 보고서 바로가기</h1>
-  <p>주간 평판 보고서와 검색 트렌드 보고서를 한 곳에 모았습니다. 카드의 요약을 읽고 「보고서 열기」로 이동하시면 됩니다.</p>
-  <div class="meta">대상 기간 2026.11.16~11.22 · 정리일 2026-11-23 · 각 보고서의 수치는 해당 보고서 발행 시점 값입니다.</div>
+  <p>주간 평판 보고서와 검색 트렌드 보고서, 통합 전략 리포트와 월간 성과보고서를 한 곳에 모았습니다. 카드의 요약을 읽고 「보고서 열기」로 이동하시면 됩니다.</p>
+  <div class="meta">주간 보고서 대상 기간 2026.11.16~11.22 · 월간 보고서 대상 2026년 9월~11월(1~22일) · 정리일 2026-11-23 · 각 보고서의 수치는 해당 보고서 발행 시점 값입니다.</div>
   <nav class="quick" aria-label="바로가기">
     <a href="#rep"><i style="background:var(--accent)"></i>평판 W48</a>
     <a href="#trend"><i style="background:var(--info)"></i>검색 트렌드 W48</a>
+    <a href="#strat"><i style="background:#b45309"></i>통합 전략 리포트</a>
+    <a href="#month"><i style="background:#15803d"></i>월간 성과 9~11월</a>
   </nav>
 </section>
 
@@ -167,6 +169,46 @@ footer.end{margin-top:26px;color:var(--faint);font-size:12px;line-height:1.7}
   </div>
 </article>
 
+
+<article class="card c-strat" id="strat">
+  <div class="head">
+    <div>
+      <span class="badge">AI 분석 · 통합 전략</span>
+      <h2>뷰티블라썸 통합 전략 리포트</h2>
+      <div class="sub">beautyblossom-analytics · report/strategy-2026-12 · 원문 페이지로 연결(내용 변경 없음)</div>
+    </div>
+  </div>
+  <ul>
+    <li>원문 페이지의 절 구성: S0 지난달 판단은 맞았나 · S1 홈페이지 접속이 어디서 오고 있나 · S2 경쟁 병원은 해외 환자를 어떻게 데려오고 있나(S2-1 병원명과 함께 시술 금액을 노출하는 광고) · S3 경쟁 병원 광고가 어느 나라에 노출되고 있나 · S4 무엇을 할 것인가(S4-1 광고를 끄면 남는 것을 만드는 방법) · S5 어떤 검색어를 공략할 것인가(S5-1 아직 우리가 없는 키워드) · S6 한 달을 어떤 순서로 진행할 것인가 · S7 무엇을 보고 성공 여부를 판단할 것인가 · S8 공략 시술 키워드 리스트.</li>
+    <li>이 허브에서는 링크만 모았습니다. 수치와 판단은 원문 페이지에서 읽으시면 됩니다.</li>
+  </ul>
+  <div class="secs wrapn">구성: <span>한눈에 보기</span><span>S0 결과 확인</span><span>S1 접속 출처</span><span>S2 경쟁 병원 유입</span><span>S3 광고 노출 국가</span><span>S4 실행</span><span>S5 공략 검색어</span><span>S6 진행 순서</span><span>S7 판단 기준</span><span>S8 키워드 리스트</span></div>
+  <div class="foot">
+    <a class="go" href="https://doctorleegh-debug.github.io/beautyblossom-analytics/report/strategy-2026-12.html" target="_blank" rel="noopener">보고서 열기 →</a>
+    <span class="aux"><a href="https://doctorleegh-debug.github.io/beautyblossom-analytics/" target="_blank" rel="noopener">beautyblossom-analytics</a></span>
+  </div>
+</article>
+
+
+<article class="card c-month" id="month">
+  <div class="head">
+    <div>
+      <span class="badge">월간 · 성과보고서</span>
+      <h2>뷰티블라썸 월간 성과보고서 · 2026년 9월~11월</h2>
+      <div class="sub">9월 · 10월 · 11월(1~22일) 월별 비교 · 발행 2026-11-23 · 원문 페이지로 연결(내용 변경 없음)</div>
+    </div>
+  </div>
+  <ul>
+    <li>원문 페이지의 구성: 홈페이지(GA4) · 구글 검색(Search Console) · 네이버 검색(서치어드바이저) · 중국 바이두 검색(담당자 수동 점검) · 유튜브 · 인스타그램 · 스레드 · 기준·미확인 항목. 나라 탭은 KR · EN · JP · CN · TW · HK · TH 7개입니다.</li>
+    <li>이 허브에서는 링크만 모았습니다. 월별 수치와 증감은 원문 페이지에서 읽으시면 됩니다.</li>
+  </ul>
+  <div class="secs wrapn">구성: <span>홈페이지 GA4</span><span>구글 검색</span><span>네이버 검색</span><span>바이두 검색</span><span>유튜브</span><span>인스타그램</span><span>스레드</span><span>기준·미확인</span></div>
+  <div class="foot">
+    <a class="go" href="https://doctorleegh-debug.github.io/beautyblossom-analytics/r/2026-11-23/" target="_blank" rel="noopener">보고서 열기 →</a>
+    <span class="aux"><a href="https://doctorleegh-debug.github.io/beautyblossom-analytics/r/" target="_blank" rel="noopener">지난 월간 보고서 목록</a></span>
+  </div>
+</article>
+
 </div>
 
 <section class="note">
@@ -174,6 +216,7 @@ footer.end{margin-top:26px;color:var(--faint);font-size:12px;line-height:1.7}
   <ol>
     <li>평판 보고서의 확인 요망 3건(강남언니 이마주름보톡스 2점 후기의 쌍꺼풀 변화 서술 · 「공장형」 표현 2건과 성예사 의사친절도 하락 · Instagram 팔로워 4주 연속 감소)을 먼저 보시면 됩니다.</li>
     <li>트렌드 보고서의 이상 신호 11개(조각주사 · 올타이트 · 울쎄라피 프라임 · 세르프 등)와 73개 중 59개 감소, 덴서티 하락 전환, 강남언니 경쟁사 이벤트 패널 6회차를 확인합니다.</li>
+    <li>통합 전략 리포트와 월간 성과보고서(9월~11월)는 beautyblossom-analytics 저장소의 원문 페이지로 바로 연결됩니다. 이 허브는 링크만 모았고 두 보고서의 내용은 그대로입니다.</li>
   </ol>
 </section>
 
