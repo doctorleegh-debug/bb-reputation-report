@@ -6,6 +6,11 @@
   "2026-11-22"
  ],
  "collected_at_kst": "2026-11-23",
+ "review_filter": {
+  "already_reported": 0,
+  "duplicate_in_collection": 0,
+  "outside_window": 0
+ },
  "new_reviews": {
   "naver_visit_window": 22,
   "google_first_written": 36,

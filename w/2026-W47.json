@@ -6,16 +6,21 @@
   "2026-11-15"
  ],
  "collected_at_kst": "2026-11-16",
+ "review_filter": {
+  "already_reported": 1,
+  "duplicate_in_collection": 0,
+  "outside_window": 0
+ },
  "new_reviews": {
   "naver_visit_window": 15,
-  "google_first_written": 40,
+  "google_first_written": 39,
   "babitalk_jp": 6,
   "sungyesa": 0,
   "gangnamunni": 43,
-  "total": 104
+  "total": 103
  },
  "sentiment": {
-  "positive": 101,
+  "positive": 100,
   "neutral": 0,
   "mixed": 1,
   "negative": 2
@@ -232,7 +237,7 @@
   "중국어": 24,
   "영어": 11,
   "태국어": 1,
-  "한국어": 2,
+  "한국어": 1,
   "별점만": 2
  },
  "instagram": {
@@ -447,7 +452,7 @@
   "threads_posts": "REPOST_FACADE items are counted separately from own posts (KR reposted 195 in the window)",
   "google_3star": "counted as mixed regardless of text",
   "google_4star": "positive text counted as positive",
-  "google_newest_first": "Google Maps newest list: 40 reviews first written in the window; displayed review count rose by 38",
+  "google_newest_first": "39 new reviews in the window after excluding 1 ID already reported in W46; displayed review count rose by 38",
   "google_1star_blank": "one 1-star review with no text or photo is counted as negative (severity 1) and kept unclassified by topic",
   "unni_low": "a 2-point InMode review (no grip, bruise) is negative severity 2; a 6-point InMode review (2-minute option too short) is mixed severity 1",
   "babitalk": "all six Babitalk JP rows are 5-star with positive text",
