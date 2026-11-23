@@ -1,0 +1,459 @@
+{
+ "issue": "2026-W48",
+ "published": "2026-11-23",
+ "window_kst": [
+  "2026-11-16",
+  "2026-11-22"
+ ],
+ "collected_at_kst": "2026-11-23",
+ "new_reviews": {
+  "naver_visit_window": 22,
+  "google_first_written": 36,
+  "babitalk_jp": 13,
+  "sungyesa": 1,
+  "gangnamunni": 54,
+  "total": 126
+ },
+ "sentiment": {
+  "positive": 122,
+  "neutral": 0,
+  "mixed": 3,
+  "negative": 1
+ },
+ "critical": 0,
+ "severity3": 1,
+ "gangnamunni": {
+  "score_distribution": {
+   "2": 1,
+   "7": 1,
+   "8": 1,
+   "9": 2,
+   "10": 49
+  },
+  "replied": 54,
+  "doctor_tags": {
+   "이건호": 8,
+   "서지연": 6,
+   "정성호": 5,
+   "김준혁": 7,
+   "이은솔": 9,
+   "최윤경": 3,
+   "미기재": 15,
+   "이기훈": 1
+  },
+  "complaint_themes": {
+   "forehead_botox_eyelid_line_change": 1,
+   "price_higher_than_other_clinics": 1,
+   "shurink_little_effect_babitalk_jp": 1,
+   "doctor_not_friendly_factory_style_sungyesa": 1,
+   "factory_style_mentions_all_channels": 2,
+   "inmode_fx_no_grip_bruise": 0,
+   "inmode_short_option_time": 0,
+   "rating_only_no_text_google": 0,
+   "consultation_first_visit_no_explanation": 0
+  }
+ },
+ "naver_mixed": 0,
+ "sungyesa": {
+  "rating": {
+   "prev": 4.0,
+   "now": 4.0
+  },
+  "evaluations": {
+   "prev": 43,
+   "now": 44
+  },
+  "new_in_window": 1,
+  "sub_scores": {
+   "doctor_kindness": 4.2,
+   "consultation": 3.7,
+   "staff_kindness": 4.0,
+   "facility": 4.4,
+   "expectation": 3.8
+  },
+  "sub_scores_prev": {
+   "doctor_kindness": 4.3
+  }
+ },
+ "google_negative": {
+  "count": 0,
+  "three_star_no_complaint_text": 0,
+  "four_star_positive_text": 0,
+  "one_star_no_text": 0
+ },
+ "google_newest_first_returned": 50,
+ "google_newest_first_pages": 3,
+ "unanswered": {
+  "naver": 0,
+  "google": 0,
+  "gangnamunni": 0,
+  "google_by_day": {}
+ },
+ "naver_searchadvisor": {
+  "https://beautyblossom.kr": {
+   "expose": 23785,
+   "click": 298,
+   "prev_expose": 22823,
+   "prev_click": 273,
+   "days": 7,
+   "prev_days": 7,
+   "code": 0
+  },
+  "https://hongdae-skin.tistory.com": {
+   "expose": 56,
+   "click": 0,
+   "prev_expose": 31,
+   "prev_click": 0,
+   "days": 7,
+   "prev_days": 7,
+   "code": 0
+  },
+  "https://en.beautyblossom.kr": {
+   "expose": 110,
+   "click": 0,
+   "prev_expose": 197,
+   "prev_click": 0,
+   "days": 7,
+   "prev_days": 7,
+   "code": 0
+  },
+  "https://jp.beautyblossom.kr": {
+   "expose": 10,
+   "click": 0,
+   "prev_expose": 11,
+   "prev_click": 0,
+   "days": 7,
+   "prev_days": 7,
+   "code": 0
+  },
+  "https://cn.beautyblossom.kr": {
+   "expose": 76,
+   "click": 1,
+   "prev_expose": 122,
+   "prev_click": 0,
+   "days": 7,
+   "prev_days": 7,
+   "code": 0
+  },
+  "https://tw.beautyblossom.kr": {
+   "expose": 8,
+   "click": 0,
+   "prev_expose": 15,
+   "prev_click": 0,
+   "days": 7,
+   "prev_days": 7,
+   "code": 0
+  },
+  "https://www.beautyblossomth.kr": {
+   "expose": 0,
+   "click": 0,
+   "prev_expose": 1,
+   "prev_click": 0,
+   "days": 0,
+   "prev_days": 7,
+   "code": 0
+  },
+  "https://hk.beautyblossom.kr": {
+   "expose": 14,
+   "click": 0,
+   "prev_expose": 11,
+   "prev_click": 0,
+   "days": 5,
+   "prev_days": 7,
+   "code": 0
+  },
+  "https://journal.beautyblossom.kr": {
+   "expose": 128,
+   "click": 3,
+   "prev_expose": 221,
+   "prev_click": 1,
+   "days": 7,
+   "prev_days": 7,
+   "code": 0
+  }
+ },
+ "cumulative": {
+  "Naver": {
+   "prev": 2810,
+   "now": 2866
+  },
+  "UNNI JP": {
+   "prev": 2967,
+   "now": 3022
+  },
+  "Google Maps": {
+   "prev": 1432,
+   "now": 1467
+  },
+  "성예사": {
+   "prev": 43,
+   "now": 44
+  }
+ },
+ "ratings": {
+  "google_maps": 5,
+  "unni_jp": 9.4,
+  "sungyesa": 4.0,
+  "babitalk_jp_display": 4.9,
+  "yeoshin": 9.6
+ },
+ "babitalk_jp_reviews_total_display": {
+  "prev": 158,
+  "now": 169
+ },
+ "google_star_distribution": {
+  "1": 7,
+  "2": 1,
+  "3": 8,
+  "4": 13,
+  "5": 1438
+ },
+ "google_topics": {
+  "Aesthetic Medicine": 134,
+  "No hard sell": 48,
+  "Chinese translation": 80,
+  "Interpretation": 20,
+  "skin analysis": 15,
+  "Chinese-speaking consultant": 19,
+  "Japanese interpreter": 10,
+  "Japanese available": 10,
+  "Gold microneedling": 11,
+  "Counseling": 44
+ },
+ "google_topics_added": [
+  "Aesthetic Medicine",
+  "Chinese translation",
+  "Interpretation",
+  "Counseling"
+ ],
+ "google_topics_removed": [
+  "medical aesthetics",
+  "Gentle doctor",
+  "translator",
+  "foreigner friendly"
+ ],
+ "google_review_languages": {
+  "영어": 16,
+  "중국어": 18,
+  "태국어": 2
+ },
+ "instagram": {
+  "KR": {
+   "followers": 1724,
+   "posts_in_window": 14,
+   "reach": 12993,
+   "views": 18225,
+   "profile_views": 254,
+   "accounts_engaged": 42,
+   "total_interactions": 92,
+   "likes": 67,
+   "comments": 3,
+   "saves": 8,
+   "shares": 7
+  },
+  "EN": {
+   "followers": 4254,
+   "posts_in_window": 12,
+   "reach": 32231,
+   "views": 42892,
+   "profile_views": 301,
+   "accounts_engaged": 494,
+   "total_interactions": 439,
+   "likes": 375,
+   "comments": 6,
+   "saves": 49,
+   "shares": 4
+  },
+  "JP": {
+   "followers": 1472,
+   "posts_in_window": 11,
+   "reach": 33679,
+   "views": 47084,
+   "profile_views": 396,
+   "accounts_engaged": 81,
+   "total_interactions": 76,
+   "likes": 52,
+   "comments": 6,
+   "saves": 13,
+   "shares": 2
+  },
+  "TH": {
+   "followers": 435,
+   "posts_in_window": 11,
+   "reach": 3299,
+   "views": 4905,
+   "profile_views": 56,
+   "accounts_engaged": 97,
+   "total_interactions": 151,
+   "likes": 96,
+   "comments": 25,
+   "saves": 4,
+   "shares": 13
+  },
+  "TW": {
+   "followers": 2255,
+   "posts_in_window": 13,
+   "reach": 14531,
+   "views": 22189,
+   "profile_views": 472,
+   "accounts_engaged": 844,
+   "total_interactions": 1845,
+   "likes": 497,
+   "comments": 1,
+   "saves": 63,
+   "shares": 623
+  }
+ },
+ "threads": {
+  "KR": {
+   "followers": 2493,
+   "own_posts_in_window": 5,
+   "reposts_in_window": 195,
+   "views": 5011,
+   "likes": 480,
+   "replies": 619,
+   "reposts": 163,
+   "quotes": 0
+  },
+  "EN": {
+   "followers": 70,
+   "own_posts_in_window": 3,
+   "reposts_in_window": 0,
+   "views": 342,
+   "likes": 4,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0
+  },
+  "JP": {
+   "followers": 104,
+   "own_posts_in_window": 5,
+   "reposts_in_window": 0,
+   "views": 590,
+   "likes": 9,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0
+  },
+  "TH": {
+   "followers": 6,
+   "own_posts_in_window": 0,
+   "reposts_in_window": 0,
+   "views": 4,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0
+  },
+  "TW": {
+   "followers": 146,
+   "own_posts_in_window": 0,
+   "reposts_in_window": 0,
+   "views": 411,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0
+  }
+ },
+ "instagram_top_post": {
+  "country": "JP",
+  "date": "2026-11-16",
+  "reach": 23949
+ },
+ "youtube_uploads_in_window": {
+  "K-Beauty Doctor Lee": 5,
+  "블라썸1호": 11
+ },
+ "tiktok": {
+  "beautyblossom_global": {
+   "followers": 1144,
+   "likes": 2816,
+   "posts_in_window": 2
+  },
+  "beautyblossom_jp": {
+   "followers": 27,
+   "likes": 188,
+   "posts_in_window": 2
+  },
+  "beautyblossom_th": {
+   "followers": 12,
+   "likes": 156,
+   "posts_in_window": 2
+  },
+  "beautyblossom_korea": {
+   "followers": 2,
+   "likes": 52,
+   "posts_in_window": 2
+  },
+  "note": "profile grid shows TikTok error screen; counts and dates read from profile embed pages"
+ },
+ "facebook_pages": {
+  "Global": 141,
+  "TW": 89,
+  "JP": 17,
+  "KR": 13,
+  "TH": 13,
+  "posts_note": "pages_read_user_content permission missing"
+ },
+ "x": {
+  "own_account": "bblossom_clinic",
+  "followers": 76,
+  "posts_in_window": 5,
+  "external_mentions_in_window": null
+ },
+ "dcard": {
+  "followers": 4,
+  "posts_total": 100,
+  "posts_in_window": 3
+ },
+ "web_search_external_mentions_in_window": 0,
+ "reddit_external_mentions_in_window": 0,
+ "reddit_method": "old.reddit search page DOM read in the owner-logged-in Orca tab (JSON search 403 there too)",
+ "threads_external_replies": {
+  "KR": 12,
+  "TW": 0,
+  "greetings_kr": 7,
+  "follow_greetings_jp": 0
+ },
+ "staff_official_count": {
+  "2026-11-16": 8,
+  "2026-11-23": 8
+ },
+ "yeoshin_doctor_list_mismatch": [],
+ "competitors_google_maps": {
+  "뷰티라운지의원 홍대글로벌": [
+   4.9,
+   1146
+  ],
+  "BeautyStone 홍대": [
+   4.9,
+   766
+  ],
+  "프로젝트유의원 홍대": [
+   5,
+   691
+  ],
+  "뷰티유의원": [
+   5,
+   264
+  ]
+ },
+ "not_collected": [
+  "instagram_comment_text",
+  "facebook_page_posts_permission",
+  "rednote_skipped"
+ ],
+ "metric_notes": {
+  "observation_gap_days": 7,
+  "threads_posts": "REPOST_FACADE items are counted separately from own posts (KR reposted 195 in the window)",
+  "google_3star": "counted as mixed regardless of text",
+  "google_4star": "positive text counted as positive",
+  "google_newest_first": "Google Maps newest list: 36 reviews first written in the window (all 5-star, all answered); displayed review count rose by 35",
+  "unni_low": "a 2-point forehead-botox review describing a lost double-eyelid fold three weeks after treatment is negative severity 3 (side-effect description, no malpractice claim); an 8-point review calling the price somewhat higher than elsewhere is mixed severity 1; 7- and 9-point reviews with positive text are positive",
+  "babitalk": "one Babitalk JP 5-star row saying Shurink had little effect is mixed severity 1; the other twelve rows are 5-star with positive text",
+  "sungyesa": "the 11/21 evaluation (hyaluronidase, doctor not friendly but satisfied, factory-style remark) is mixed severity 1",
+  "browser": "login-gated pages read through ego-browser; X through the agent-reach OpenCLI Chrome profile; Reddit search pages and the Naver Search Advisor console through the Orca browser tabs the owner logged into"
+ },
+ "regulation_news_in_window": 5
+}
