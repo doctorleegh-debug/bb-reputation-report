@@ -445,7 +445,7 @@
  },
  "web_search_external_mentions_in_window": 0,
  "reddit_external_mentions_in_window": 0,
- "reddit_method": "old.reddit search page DOM read in the Orca browser tab (JSON search 403 on ego)",
+ "reddit_method": "subreddit search pages (last month, newest) for two company-name queries plus a control query; re-checked on www.reddit.com search pages the same day",
  "threads_external_replies": {
   "KR": 62,
   "TW": 0,
@@ -455,6 +455,56 @@
  "staff_official_count": {
   "2026-11-23": 8,
   "2026-11-30": 8
+ },
+ "unni_jp_doctors": {
+  "이건호 대표원장": {
+   "rating": 9.5,
+   "reviews": 576,
+   "prev_rating": 9.5,
+   "prev_reviews": 564
+  },
+  "김준혁 원장": {
+   "rating": 9.9,
+   "reviews": 170,
+   "prev_rating": 9.9,
+   "prev_reviews": 156
+  },
+  "정성호 원장": {
+   "rating": 10.0,
+   "reviews": 55,
+   "prev_rating": 10.0,
+   "prev_reviews": 47
+  },
+  "서지연 원장": {
+   "rating": 9.6,
+   "reviews": 49,
+   "prev_rating": 9.7,
+   "prev_reviews": 42
+  },
+  "최윤경 원장": {
+   "rating": 10.0,
+   "reviews": 39,
+   "prev_rating": null,
+   "prev_reviews": null
+  },
+  "김우종 원장": {
+   "rating": 10.0,
+   "reviews": 25,
+   "prev_rating": null,
+   "prev_reviews": null
+  },
+  "이은솔 원장": {
+   "rating": 10.0,
+   "reviews": 21,
+   "prev_rating": null,
+   "prev_reviews": null
+  },
+  "이기훈 원장": {
+   "rating": 9.9,
+   "reviews": 13,
+   "prev_rating": null,
+   "prev_reviews": null
+  }
  },
  "yeoshin_doctor_list_mismatch": [],
  "sungyesa_registered_doctor_mismatch_resolved": true,
@@ -490,7 +540,7 @@
   "unni_low": "two 6-point filler-removal reviews describing no pre-injection palpation or explanation (one calls the clinic factory-style, one describes doctor-to-doctor variance) are negative severity 2; a 7-point review saying the male doctor is better and an 8-point review calling the wait somewhat long are mixed severity 1; other 7/8/9-point reviews with positive text are positive",
   "babitalk": "all six Babitalk JP rows are 5-star with positive text",
   "sungyesa": "the only new evaluation was written 2026-11-30 03:19 (outside the window) and is carried to the next issue",
-  "browser": "login-gated pages read through ego-browser; X through the agent-reach OpenCLI Chrome profile; Reddit search pages and the Naver Search Advisor console through Orca browser tabs; GA4 VN figure read from the Orca screen the owner opened"
+  "browser": "login-gated pages read in a logged-in browser session; GA4 VN figures read from the property home (last 7 days)"
  },
  "regulation_news_in_window": 6
 }
