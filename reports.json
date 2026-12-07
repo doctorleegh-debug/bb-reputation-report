@@ -1,18 +1,40 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "rule": "주차(ISO week)마다 새 URL. 같은 주차 재발행은 같은 URL 덮어쓰기(이전 버전은 git 이력에 보존). 루트 index.html은 최신 평판 보고서 사본.",
  "latest": "https://doctorleegh-debug.github.io/bb-reputation-report/",
  "reports": [
   {
    "type": "보고서 허브",
-   "published": "2026-11-30",
-   "url": "https://bb-reputation-report.pages.dev/hub/2026-11-30.html",
+   "published": "2026-12-07",
+   "url": "https://bb-reputation-report.pages.dev/hub/2026-12-07.html",
    "includes": [
-    "평판 2026-W49",
-    "검색 트렌드 2026-W49",
+    "평판 2026-W50",
+    "검색 트렌드 2026-W50",
     "메타 광고 DB 유입현황(외부 링크)"
    ],
-   "note": "지난 회차(11/23) 발행 보고서는 넣지 않음"
+   "note": "지난 회차(11/30) 발행 보고서는 넣지 않음 · 메타 광고 DB 대시보드는 12/1~12/7 자료로 갱신돼 링크 유지"
+  },
+  {
+   "type": "평판",
+   "week": "2026-W50",
+   "published": "2026-12-07",
+   "url": "https://bb-reputation-report.pages.dev/w/2026-W50.html",
+   "stats": "https://bb-reputation-report.pages.dev/w/2026-W50.json"
+  },
+  {
+   "type": "검색 트렌드",
+   "round": 16,
+   "week": "2026-W50",
+   "published": "2026-12-07",
+   "url": "https://bb-reputation-report.pages.dev/trend/2026-W50.html",
+   "stats": "https://bb-reputation-report.pages.dev/trend/2026-W50.json"
+  },
+  {
+   "type": "메타 광고 DB 유입현황",
+   "published": "2026-12-07",
+   "url": "https://beautyblossom-project-bf4006.gitlab.io/2612/db-report/",
+   "external": true,
+   "note": "지속 갱신 대시보드 · 12/01~12/07 자료 표시 중 · 링크 카드 유지"
   },
   {
    "type": "평판",
@@ -28,13 +50,6 @@
    "published": "2026-11-30",
    "url": "https://bb-reputation-report.pages.dev/trend/2026-W49.html",
    "stats": "https://bb-reputation-report.pages.dev/trend/2026-W49.json"
-  },
-  {
-   "type": "메타 광고 DB 유입현황",
-   "published": "2026-11-30",
-   "url": "https://beautyblossom-project-bf4006.gitlab.io/2612/db-report/",
-   "external": true,
-   "note": "이번 주 허브에 링크 카드로 추가 · 내용 변경 없음"
   },
   {
    "type": "보고서 허브",
