@@ -1,8 +1,51 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "rule": "주차(ISO week)마다 새 URL. 같은 주차 재발행은 같은 URL 덮어쓰기(이전 버전은 git 이력에 보존). 루트 index.html은 최신 평판 보고서 사본.",
  "latest": "https://doctorleegh-debug.github.io/bb-reputation-report/",
  "reports": [
+  {
+   "type": "보고서 허브",
+   "published": "2026-12-14",
+   "url": "https://bb-reputation-report.pages.dev/hub/2026-12-14.html",
+   "includes": [
+    "평판 2026-W51",
+    "검색 트렌드 2026-W51",
+    "SEO·GEO 검색 노출 2회차",
+    "메타 광고 DB 유입현황(외부 링크)"
+   ],
+   "note": "지난 회차(12/07) 발행 보고서는 넣지 않음 · 메타 광고 DB 대시보드는 같은 주소의 지속 갱신 페이지라 링크 카드 유지"
+  },
+  {
+   "type": "평판",
+   "week": "2026-W51",
+   "published": "2026-12-14",
+   "url": "https://bb-reputation-report.pages.dev/w/2026-W51.html",
+   "stats": "https://bb-reputation-report.pages.dev/w/2026-W51.json"
+  },
+  {
+   "type": "검색 트렌드",
+   "round": 17,
+   "week": "2026-W51",
+   "published": "2026-12-14",
+   "url": "https://bb-reputation-report.pages.dev/trend/2026-W51.html",
+   "stats": "https://bb-reputation-report.pages.dev/trend/2026-W51.json"
+  },
+  {
+   "type": "SEO·GEO 검색 노출",
+   "round": 2,
+   "week": "2026-W51",
+   "published": "2026-12-14",
+   "url": "https://bb-reputation-report.pages.dev/seo/2026-12-14.html",
+   "stats": "https://bb-reputation-report.pages.dev/seo/2026-12-14.json",
+   "note": "구글 서치콘솔 30개 속성 · 네이버 서치어드바이저 10개 사이트 · 애널리틱스 17개 속성 · AI 검색 노출 조사 531개 키워드(네이버 AI 브리핑 · 네이버 검색 본문 · 구글 AI 개요 지역 키워드) · 1회차(12/07)와 같은 방법"
+  },
+  {
+   "type": "메타 광고 DB 유입현황",
+   "published": "2026-12-14",
+   "url": "https://beautyblossom-project-bf4006.gitlab.io/2612/db-report/",
+   "external": true,
+   "note": "지속 갱신 대시보드 · 링크 카드 유지"
+  },
   {
    "type": "보고서 허브",
    "published": "2026-12-07",
